@@ -11,3 +11,5 @@
 * dbGaP data dictionary: ftp://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000722/phs000722.v1.p1/pheno_variable_summaries/phs000722.v1.pht003899.v1.Colon_CIP_Subject_Phenotypes.data_dict.xml
 * FHIR RDF representation: http://hl7-fhir.github.io/rdf.html
 * CIMI Homepage http://www.opencimi.org/
+* JSKOS JSON-LD Context https://gbv.github.io/jskos/jskos.html#json-ld-context
+* JSKOS Mapping Property Example http://gbv.github.io/jskos/jskos.html#mappings-1
