@@ -6,8 +6,7 @@
 
 ## Action Items (October 28, 2015)
 * build services to convert dbGaP data dictionaries into JSON-LD
-* create an initial set of mappings between local variables and FHIR data elements
-** using SKOS mapping properties
+* create an initial set of mappings between local variables and FHIR data elements using SKOS mapping properties
 * build tools that can embed the FHIR data elements into dbGaP dd in JSON-LD
 * in next step will look at the FHIR-based query machanism.
 
