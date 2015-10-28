@@ -9,6 +9,7 @@
 * create an initial set of mappings between local variables and FHIR data elements using SKOS mapping properties
 * build tools that can embed the FHIR data elements into dbGaP dd in JSON-LD
 * in next step will look at the FHIR-based query machanism.
+* Create the repository in biocaddie GitHub at https://github.com/biocaddie
 
 ## Useful Links
 * XML2JSON http://informatics.mayo.edu/cts2/services/xmlToJson/
@@ -19,3 +20,4 @@
 * CIMI Homepage http://www.opencimi.org/
 * JSKOS JSON-LD Context https://gbv.github.io/jskos/jskos.html#json-ld-context
 * JSKOS Mapping Property Example http://gbv.github.io/jskos/jskos.html#mappings-1
+* http://www.ddialliance.org/
