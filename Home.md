@@ -4,7 +4,7 @@
 * bioCADDIE pilot project announcement https://biocaddie.org/pilot-project-harvester-announcement
 * BioCADDIE Homepage https://biocaddie.org/
 
-# Action Items (October 28, 2015)
+## Action Items (October 28, 2015)
 * build services to convert dbGaP data dictionaries into JSON-LD
 * create an initial set of mappings between local variables and FHIR data elements
 ** using SKOS mapping properties
