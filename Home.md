@@ -43,7 +43,7 @@
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161710.v1> rdfs:label "Treatment Status" ;
 	skos:closeMatch <http://hl7.org/fhir/MedicationAdministration.status> .
 
-```xml
+```
 
 ## Useful Links
 * XML2JSON http://informatics.mayo.edu/cts2/services/xmlToJson/
