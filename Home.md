@@ -15,7 +15,7 @@
 ### 
 * ftp://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000385/phs000385.v1.p1/pheno_variable_summaries/phs000385.v1.pht002341.v1.Epigenetic_Colorectal_Cancer_Subject_Phenotypes.data_dict.xml
 
-`xml
+```xml
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix dbgap: <http://www.ncbi.nlm.nih.gov/gap/dataset/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
@@ -43,7 +43,7 @@
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161710.v1> rdfs:label "Treatment Status" ;
 	skos:closeMatch <http://hl7.org/fhir/MedicationAdministration.status> .
 
-`xml
+```xml
 
 ## Useful Links
 * XML2JSON http://informatics.mayo.edu/cts2/services/xmlToJson/
