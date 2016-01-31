@@ -10,6 +10,7 @@
 * Resources
 * Datatypes
 * Data Model Elements
+* Value Sets
 
 #### bioCADDIE Metadata Schema
 * https://biocaddie.org/group/working-group/working-group-3-descriptive-metadata-datasets
