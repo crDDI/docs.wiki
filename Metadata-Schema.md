@@ -1,3 +1,7 @@
+#### Goals
+* Align dbGap Dataset Metadata with FHIR Metadata
+* Align dbGap Dataset Metadata with bioCADDIE Metadata Schema
+* Align all metadata schemas with ISO/IEC 11179 Metamodel Schema
 
 #### dbGaP Metadata
 * Study
