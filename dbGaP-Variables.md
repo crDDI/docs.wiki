@@ -8,7 +8,8 @@
 
 
 #### OpenRefine script
-* forEach(value.parseHtml().select('variable name'), n, n.htmlText())
+* jsonize(forEach(value.parseHtml().select('variable name'), n, n.htmlText()))
+* jsonize(forEach(value.parseHtml().select('variable'), n, n.htmlAttr("id")))
 
 
 
