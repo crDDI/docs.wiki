@@ -7,7 +7,8 @@
 * select top 20 variables for annotations
 
 
-
+#### OpenRefine script
+* forEach(value.parseHtml().select('variable name'), n, n.htmlText())
 
 
 
