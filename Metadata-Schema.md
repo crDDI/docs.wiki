@@ -42,6 +42,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix fhir: <http://hl7.org/fhir/mms#> .
+@prefix mms:<http://rdf.cdisc.org/mms#> .
 
 ## Study
 dbgap:phs000722.v1 rdf:type biocaddie:Study;
@@ -54,6 +55,7 @@ dbgap:phs000722.v1 rdf:type biocaddie:Study;
 
 ## Dataset1
 dbgap:pht005066.v1 rdf:type biocaddie:Dataset;
+                   mms:context fhir:Observation ;
                    biocaddie:producedBy dbgap:phs000722.v1;
                    biocaddie:title "The subject consent file includes subject IDs, consent information, subject aliases and affection status for case control status of the subject. All subjects are patients with metastatic and/or recurrent head and neck squamous cell carcinoma. ";
                    biocaddie:date "Mon Nov 30 09:42:23 2015";
@@ -69,6 +71,7 @@ dbgap:phv00253492.v1 rdf:type biocaddie:Dimension;
                    biocaddie:identifierScheme "dbGaP";
                    biocaddie:name "SUBJECT_ID";
                    biocaddie:dimensionType fhir:Patient.identifier ;
+                   mms:context fhir:Observation.code ;
                    biocaddie:partOf dbgap:pht005066.v1 .
 
 
