@@ -37,7 +37,7 @@
 
 ```xml
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix dbgap: <http://www.ncbi.nlm.nih.gov/gap/dataset/> .
+@prefix dbgap: <http://www.ncbi.nlm.nih.gov/gap/mms#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -45,19 +45,19 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix fhir: <http://hl7.org/fhir/> .
 
-<http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161705.v1> rdfs:label "SUBJID" ;
+<http://www.ncbi.nlm.nih.gov/gap/mms#phv00161705.v1> rdfs:label "SUBJID" ;
 	skos:closeMatch <http://hl7.org/fhir/Observation.subject.Patient.identifier> .
 
-<http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161706.v1> rdfs:label "Site of Primary (Event)" ;
+<http://www.ncbi.nlm.nih.gov/gap/mms#phv00161706.v1> rdfs:label "Site of Primary (Event)" ;
 	skos:closeMatch <http://hl7.org/fhir/Observation.bodySite> .
 
-<http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161707.v1> rdfs:label "age" ;
+<http://www.ncbi.nlm.nih.gov/gap/mms#phv00161707.v1> rdfs:label "age" ;
 	skos:closeMatch <http://hl7.org/fhir/Observation.code.Age.C25150> .
 
-<http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161708.v1> rdfs:label "sex" ;
+<http://www.ncbi.nlm.nih.gov/gap/mms#phv00161708.v1> rdfs:label "sex" ;
 	skos:closeMatch <http://hl7.org/fhir/Observation.subject.Patient.gender> .
 
-<http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161709.v1> rdfs:label "Site(s) of Disease" ;
+<http://www.ncbi.nlm.nih.gov/gap/mms#phv00161709.v1> rdfs:label "Site(s) of Disease" ;
 	skos:closeMatch <http://hl7.org/fhir/Observation.code.x> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161710.v1> rdfs:label "Treatment Status" ;
