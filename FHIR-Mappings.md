@@ -1,6 +1,5 @@
 #### FHIR Mappings
 
-```xml
 variable_names	FHIR_Element
 Age	Observation.code(Age.C25150)
 age	Observation.code(Age.C25150)
@@ -31,7 +30,7 @@ Sex	Observation.subject(Patient.gender)
 SUBJECT_ID	Observation.subject(Patient.identifier)
 subjid	Observation.subject(Patient.identifier)
 SUBJID	Observation.subject(Patient.identifier)
-'''
+
 
 #### for a particular data dictionary 
 * ftp://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000385/phs000385.v1.p1/pheno_variable_summaries/phs000385.v1.pht002341.v1.Epigenetic_Colorectal_Cancer_Subject_Phenotypes.data_dict.xml
