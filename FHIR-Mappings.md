@@ -58,9 +58,9 @@
 	skos:closeMatch <http://hl7.org/fhir/Observation.subject.Patient.gender> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161709.v1> rdfs:label "Site(s) of Disease" ;
-	skos:closeMatch <http://hl7.org/fhir/Observation.code.Condition.bodySite> .
+	skos:closeMatch <http://hl7.org/fhir/Observation.code.x> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161710.v1> rdfs:label "Treatment Status" ;
-	skos:closeMatch <http://hl7.org/fhir/Observation.code.MedicationAdministration.status> .
+	skos:closeMatch <http://hl7.org/fhir/Observation.code.x> .
 
 ```
