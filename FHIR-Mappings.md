@@ -46,21 +46,21 @@
 @prefix fhir: <http://hl7.org/fhir/> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161705.v1> rdfs:label "SUBJID" ;
-	skos:closeMatch <http://hl7.org/fhir/Patient.identifier> .
+	skos:closeMatch <http://hl7.org/fhir/Observation.subject.Patient.identifier> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161706.v1> rdfs:label "Site of Primary (Event)" ;
 	skos:closeMatch <http://hl7.org/fhir/Observation.bodySite> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161707.v1> rdfs:label "age" ;
-	skos:closeMatch <http://hl7.org/fhir/Patient.birthDate> .
+	skos:closeMatch <http://hl7.org/fhir/Observation.code.Age.C25150> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161708.v1> rdfs:label "sex" ;
-	skos:closeMatch <http://hl7.org/fhir/Patient.gender> .
+	skos:closeMatch <http://hl7.org/fhir/Observation.subject.Patient.gender> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161709.v1> rdfs:label "Site(s) of Disease" ;
-	skos:closeMatch <http://hl7.org/fhir/Condition.bodySite> .
+	skos:closeMatch <http://hl7.org/fhir/Observation.code.Condition.bodySite> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161710.v1> rdfs:label "Treatment Status" ;
-	skos:closeMatch <http://hl7.org/fhir/MedicationAdministration.status> .
+	skos:closeMatch <http://hl7.org/fhir/Observation.code.MedicationAdministration.status> .
 
 ```
