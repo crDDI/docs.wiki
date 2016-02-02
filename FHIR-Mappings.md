@@ -1,5 +1,39 @@
-## FHIR Mappings
-### 
+#### FHIR Mappings
+
+```xml
+variable_names	FHIR_Element
+Age	Observation.code(Age.C25150)
+age	Observation.code(Age.C25150)
+AGE	Observation.code(Age.C25150)
+AGE_AT_DIAGNOSIS	Observation.code(Age.C25150)
+Age_baseline	Observation.code(Age.C25150)
+age_onset	Observation.code(Age.C25150)
+bmi	Observation.code(Body_Mass_Index.C16358)
+BMI	Observation.code(Body_Mass_Index.C16358)
+weight	Observation.code(Body_Weight.C81328)
+Weight	Observation.code(Body_Weight.C81328)
+ETHNICITY	Observation.code(Ethnic_Group.C16564)
+Ethnicity	Observation.code(Ethnic_Group.C16564)
+ethnicity	Observation.code(Ethnic_Group.C16564)
+height	Observation.code(Height.C25347)
+Height	Observation.code(Height.C25347)
+race	Observation.code(Race.C17069)
+Race	Observation.code(Race.C17069)
+RACE	Observation.code(Race.C17069)
+Stage	Observation.code(Stage.C16899)
+VITAL_STATUS	Observation.code(Vital_Status.C25717)
+gender	Observation.subject(Patient.gender)
+GENDER	Observation.subject(Patient.gender)
+Gender	Observation.subject(Patient.gender)
+sex	Observation.subject(Patient.gender)
+SEX	Observation.subject(Patient.gender)
+Sex	Observation.subject(Patient.gender)
+SUBJECT_ID	Observation.subject(Patient.identifier)
+subjid	Observation.subject(Patient.identifier)
+SUBJID	Observation.subject(Patient.identifier)
+'''
+
+#### for a particular data dictionary 
 * ftp://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000385/phs000385.v1.p1/pheno_variable_summaries/phs000385.v1.pht002341.v1.Epigenetic_Colorectal_Cancer_Subject_Phenotypes.data_dict.xml
 
 ```xml
