@@ -43,24 +43,24 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix fhir: <http://hl7.org/fhir/> .
+@prefix fhir: <http://hl7.org/fhir/mms#> .
 
 <http://www.ncbi.nlm.nih.gov/gap/mms#phv00161705.v1> rdfs:label "SUBJID" ;
-	skos:closeMatch <http://hl7.org/fhir/Observation.subject.Patient.identifier> .
+	skos:closeMatch <http://hl7.org/fhir/mms#Observation.subject.Patient.identifier> .
 
 <http://www.ncbi.nlm.nih.gov/gap/mms#phv00161706.v1> rdfs:label "Site of Primary (Event)" ;
-	skos:closeMatch <http://hl7.org/fhir/Observation.bodySite> .
+	skos:closeMatch <http://hl7.org/fhir/mms#Observation.bodySite> .
 
 <http://www.ncbi.nlm.nih.gov/gap/mms#phv00161707.v1> rdfs:label "age" ;
-	skos:closeMatch <http://hl7.org/fhir/Observation.code.Age.C25150> .
+	skos:closeMatch <http://hl7.org/fhir/mms#Observation.code.Age.C25150> .
 
 <http://www.ncbi.nlm.nih.gov/gap/mms#phv00161708.v1> rdfs:label "sex" ;
-	skos:closeMatch <http://hl7.org/fhir/Observation.subject.Patient.gender> .
+	skos:closeMatch <http://hl7.org/fhir/mms#Observation.subject.Patient.gender> .
 
 <http://www.ncbi.nlm.nih.gov/gap/mms#phv00161709.v1> rdfs:label "Site(s) of Disease" ;
-	skos:closeMatch <http://hl7.org/fhir/Observation.code.x> .
+	skos:closeMatch <http://hl7.org/fhir/mms#Observation.code.x> .
 
 <http://www.ncbi.nlm.nih.gov/gap/dataset/phv00161710.v1> rdfs:label "Treatment Status" ;
-	skos:closeMatch <http://hl7.org/fhir/Observation.code.x> .
+	skos:closeMatch <http://hl7.org/fhir/mms#Observation.code.x> .
 
 ```
