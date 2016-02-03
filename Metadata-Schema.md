@@ -24,15 +24,6 @@
 * http://www.cdisc.org/rdf
 * https://github.com/phuse-org/rdf.cdisc.org
 
-#### schema.org
-* http://schema.org/MedicalStudy
-* https://schema.org/Dataset
-
-#####  schema.org strategy discussion
-* Analyzing Schema.org http://iswc2014.semanticweb.org/raw.githubusercontent.com/lidingpku/iswc2014/master/paper/87960257-analyzing-schemaorg.pdf?raw=true
-* Semantics for Interoperable Systems http://www.jfsowa.com/ikl/
-* ontology-forum discussion: https://groups.google.com/forum/#!forum/ontolog-forum
-
 #### Example
 * ftp://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001007/phs001007.v1.p1/pheno_variable_summaries/
 * Subject: ftp://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001007/phs001007.v1.p1/pheno_variable_summaries/phs001007.v1.pht005066.v1.HNSCC_Metastasis_Recurrence_Subject.data_dict.xml
