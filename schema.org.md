@@ -1,7 +1,7 @@
 
 #### schema.org
 * http://schema.org/MedicalStudy
-* https://schema.org/Dataset
+* http://schema.org/Dataset
 
 #####  schema.org strategy discussion
 * Analyzing Schema.org http://iswc2014.semanticweb.org/raw.githubusercontent.com/lidingpku/iswc2014/master/paper/87960257-analyzing-schemaorg.pdf?raw=true
