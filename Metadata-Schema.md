@@ -71,7 +71,7 @@ dbgap:phv00253492.v1 rdf:type biocaddie:Dimension;
                    biocaddie:identifierScheme "dbGaP";
                    biocaddie:name "SUBJECT_ID";
                    biocaddie:dimensionType fhir:Patient.identifier ;
-                   mms:context fhir:Observation.code ;
+                   mms:context fhir:Observation.subject ;
                    biocaddie:partOf dbgap:pht005066.v1 .
 
 
