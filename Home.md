@@ -6,16 +6,17 @@
 
 #### Background
 * An important role of the biomedical and healthCAre Data Discovery Index Ecosystem (bioCADDIE) is to promote data integration through the adoption of content standards and alignment to common data elements and high-level schema. 
+
 #### Overall Goal
 * The overall goal is to design, develop and evaluate a prototype of clinical research data discovery index (crDDI) leveraging both standards-based representation and scalable Semantic Web technologies. 
 * The ultimate goal is to advance clinical research data discovery and analytic capabilities for clinical and translational centers and investigators. 
+
 #### Specific Aims
 * Aim1: Create methods for indexing phenotype variables in the clinical research datasets using HL7 FHIR;
 * Aim 2: Expose and validate embedded metadata in clinical research datasets. 
 
 
-
-## Useful Links
+#### Useful Links
 * XML2JSON http://informatics.mayo.edu/cts2/services/xmlToJson/
 * JSON-LD Playground http://json-ld.org/playground/
 * Shape Expressions (ShEx) JSON Formats http://shexspec.github.io/primer/ShExJ#schema
