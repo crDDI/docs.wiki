@@ -1,15 +1,17 @@
 
-# Feasibility Study of Indexing Clinical Research Data Using HL7 FHIR
+### Feasibility Study of Indexing Clinical Research Data Using HL7 FHIR
 * This is a bioCADDIE Pilot Project on Harvester
 * bioCADDIE pilot project announcement https://biocaddie.org/pilot-project-harvester-announcement
 * BioCADDIE Homepage https://biocaddie.org/
 
-## Action Items (October 28, 2015)
-* build services to convert dbGaP data dictionaries into JSON-LD
-* create an initial set of mappings between local variables and FHIR data elements using SKOS mapping properties
-* build tools that can embed the FHIR data elements into dbGaP dd in JSON-LD
-* in next step will look at the FHIR-based query machanism.
-* Create the repository in biocaddie GitHub at https://github.com/biocaddie
+#### Background
+* An important role of the biomedical and healthCAre Data Discovery Index Ecosystem (bioCADDIE) is to promote data integration through the adoption of content standards and alignment to common data elements and high-level schema. 
+#### Overall Goal
+* The overall goal is to design, develop and evaluate a prototype of clinical research data discovery index (crDDI) leveraging both standards-based representation and scalable Semantic Web technologies. 
+* The ultimate goal is to advance clinical research data discovery and analytic capabilities for clinical and translational centers and investigators. 
+#### Specific Aims
+* Aim1: Create methods for indexing phenotype variables in the clinical research datasets using HL7 FHIR;
+* Aim 2: Expose and validate embedded metadata in clinical research datasets. 
 
 
 
