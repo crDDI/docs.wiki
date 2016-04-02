@@ -1,6 +1,6 @@
 
 ### Feasibility Study of Indexing Clinical Research Data Using HL7 FHIR
-* This is a bioCADDIE Pilot Project on Harvester
+* This is a bioCADDIE Pilot Project on Harvester https://github.com/crDDI/docs/wiki
 * bioCADDIE pilot project announcement https://biocaddie.org/pilot-project-harvester-announcement
 * BioCADDIE Homepage https://biocaddie.org/
 
@@ -27,5 +27,5 @@
 * JSKOS Mapping Property Example http://gbv.github.io/jskos/jskos.html#mappings-1
 * http://www.ddialliance.org/
 
-## Implementations
+#### Implementations
 * JSON Schema to JSON-LD Context Transformation
