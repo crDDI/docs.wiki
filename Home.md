@@ -1,6 +1,6 @@
 
 ### Feasibility Study of Indexing Clinical Research Data Using HL7 FHIR
-* This is a bioCADDIE Pilot Project on Harvester https://github.com/crDDI/docs/wiki
+* This is a bioCADDIE Pilot Project on Harvester http://crddi.github.io/docs/
 * bioCADDIE pilot project announcement https://biocaddie.org/pilot-project-harvester-announcement
 * BioCADDIE Homepage https://biocaddie.org/
 
@@ -15,7 +15,6 @@
 * Aim1: Create methods for indexing phenotype variables in the clinical research datasets using HL7 FHIR;
 * Aim 2: Expose and validate embedded metadata in clinical research datasets. 
 
-
 #### Useful Links
 * XML2JSON http://informatics.mayo.edu/cts2/services/xmlToJson/
 * JSON-LD Playground http://json-ld.org/playground/
@@ -28,4 +27,4 @@
 * http://www.ddialliance.org/
 
 #### Implementations
-* JSON Schema to JSON-LD Context Transformation
+* https://github.com/crDDI
