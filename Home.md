@@ -15,6 +15,9 @@
 * Aim1: Create methods for indexing phenotype variables in the clinical research datasets using HL7 FHIR;
 * Aim 2: Expose and validate embedded metadata in clinical research datasets. 
 
+#### Implementations
+* https://github.com/crDDI
+
 #### Useful Links
 * XML2JSON http://informatics.mayo.edu/cts2/services/xmlToJson/
 * JSON-LD Playground http://json-ld.org/playground/
@@ -25,6 +28,3 @@
 * JSKOS JSON-LD Context https://gbv.github.io/jskos/jskos.html#json-ld-context
 * JSKOS Mapping Property Example http://gbv.github.io/jskos/jskos.html#mappings-1
 * http://www.ddialliance.org/
-
-#### Implementations
-* https://github.com/crDDI
