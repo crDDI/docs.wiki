@@ -14,7 +14,9 @@
 * Semantics for Interoperable Systems http://www.jfsowa.com/ikl/
 * ontology-forum discussion: https://groups.google.com/forum/#!forum/ontolog-forum
 * OWL version of schema.org: http://topbraid.org/schema/
+
 ##### Note for HCLS meeting 2016/05/24
+
 ```xml
 
 from David Booth to Everyone:
